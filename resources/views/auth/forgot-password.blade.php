@@ -1,0 +1,3 @@
+<x-layouts.app title="Lupa Password - CloudTroops">
+<section class="section narrow"><p class="eyebrow">Account recovery</p><h1>Lupa password</h1><p class="lead">Masukkan email akun founder. CloudTroops akan mengirim link reset password.</p>@include('products.partials-errors')<form class="form" method="post" action="{{ route('password.email') }}">@csrf<label>Email<input type="email" name="email" value="{{ old('email') }}" required autofocus></label><button class="btn primary">Kirim Link Reset</button><a class="btn" href="{{ route('login') }}">Kembali ke login</a></form></section>
+</x-layouts.app>

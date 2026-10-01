@@ -1,0 +1,566 @@
+{
+  "communities": {
+    "0": [
+      "app_http_controllers_admincontroller",
+      "app_http_controllers_admincontroller_admincontroller",
+      "app_http_controllers_admincontroller_admincontroller_ensureadmin",
+      "app_http_controllers_admincontroller_admincontroller_index",
+      "app_http_controllers_admincontroller_admincontroller_updateproduct",
+      "app_http_controllers_authcontroller",
+      "app_http_controllers_authcontroller_authcontroller",
+      "app_http_controllers_authcontroller_authcontroller_login",
+      "app_http_controllers_authcontroller_authcontroller_logout",
+      "app_http_controllers_authcontroller_authcontroller_register",
+      "app_http_controllers_authcontroller_authcontroller_showlogin",
+      "app_http_controllers_authcontroller_authcontroller_showregister",
+      "app_http_controllers_controller",
+      "app_http_controllers_controller_controller",
+      "app_http_controllers_dashboardcontroller",
+      "app_http_controllers_dashboardcontroller_dashboardcontroller",
+      "app_http_controllers_dashboardcontroller_dashboardcontroller_invoke",
+      "app_http_controllers_feedbackcontroller",
+      "app_http_controllers_feedbackcontroller_feedbackcontroller_store",
+      "app_http_controllers_productcontroller",
+      "app_http_controllers_productcontroller_productcontroller",
+      "app_http_controllers_productcontroller_productcontroller_authorizeowner",
+      "app_http_controllers_productcontroller_productcontroller_create",
+      "app_http_controllers_productcontroller_productcontroller_destroy",
+      "app_http_controllers_productcontroller_productcontroller_edit",
+      "app_http_controllers_productcontroller_productcontroller_index",
+      "app_http_controllers_productcontroller_productcontroller_normalizetagsanduploads",
+      "app_http_controllers_productcontroller_productcontroller_show",
+      "app_http_controllers_productcontroller_productcontroller_store",
+      "app_http_controllers_productcontroller_productcontroller_uniqueslug",
+      "app_http_controllers_productcontroller_productcontroller_update",
+      "app_http_controllers_productcontroller_productcontroller_upvote",
+      "app_http_controllers_productcontroller_productcontroller_validateddata",
+      "app_models_product_product",
+      "illuminate_http_redirectresponse",
+      "illuminate_http_request",
+      "illuminate_support_facades_auth",
+      "illuminate_support_facades_mail",
+      "illuminate_support_facades_route",
+      "illuminate_support_facades_storage",
+      "illuminate_view_view",
+      "routes_web"
+    ],
+    "1": [
+      "composer",
+      "composer_allow_plugins_pestphp_pest_plugin",
+      "composer_allow_plugins_php_http_discovery",
+      "composer_autoload",
+      "composer_autoload_dev",
+      "composer_autoload_dev_psr_4",
+      "composer_autoload_psr_4",
+      "composer_config",
+      "composer_config_allow_plugins",
+      "composer_config_optimize_autoloader",
+      "composer_config_preferred_install",
+      "composer_config_sort_packages",
+      "composer_description",
+      "composer_extra",
+      "composer_extra_laravel",
+      "composer_keywords",
+      "composer_laravel_dont_discover",
+      "composer_license",
+      "composer_minimum_stability",
+      "composer_name",
+      "composer_prefer_stable",
+      "composer_psr_4_app",
+      "composer_psr_4_database_factories",
+      "composer_psr_4_database_seeders",
+      "composer_psr_4_tests",
+      "composer_require",
+      "composer_require_dev",
+      "composer_require_dev_fakerphp_faker",
+      "composer_require_dev_laravel_pail",
+      "composer_require_dev_laravel_pao",
+      "composer_require_dev_laravel_pint",
+      "composer_require_dev_mockery_mockery",
+      "composer_require_dev_nunomaduro_collision",
+      "composer_require_dev_phpunit_phpunit",
+      "composer_require_laravel_framework",
+      "composer_require_laravel_tinker",
+      "composer_require_php",
+      "composer_schema",
+      "composer_type",
+      "ref_framework",
+      "ref_laravel"
+    ],
+    "2": [
+      "app_models_product_product_feedback",
+      "app_models_user",
+      "app_models_user_user",
+      "app_models_user_user_casts",
+      "app_models_user_user_products",
+      "config_auth",
+      "database_seeders_databaseseeder",
+      "database_seeders_databaseseeder_databaseseeder",
+      "database_seeders_databaseseeder_databaseseeder_run",
+      "illuminate_database_eloquent_attributes_fillable",
+      "illuminate_database_eloquent_attributes_hidden",
+      "illuminate_database_eloquent_relations_hasmany",
+      "illuminate_database_seeder",
+      "illuminate_foundation_auth_user",
+      "illuminate_foundation_testing_refreshdatabase",
+      "illuminate_foundation_testing_testcase",
+      "illuminate_notifications_notifiable",
+      "tests_feature_adminmoderationtest",
+      "tests_feature_adminmoderationtest_adminmoderationtest",
+      "tests_feature_adminmoderationtest_adminmoderationtest_test_admin_can_hide_product_and_hidden_product_is_not_public",
+      "tests_feature_dashboardfeedbacktest",
+      "tests_feature_dashboardfeedbacktest_dashboardfeedbacktest",
+      "tests_feature_dashboardfeedbacktest_dashboardfeedbacktest_test_founder_dashboard_shows_and_filters_owned_feedback",
+      "tests_feature_exampletest",
+      "tests_feature_exampletest_exampletest",
+      "tests_feature_exampletest_exampletest_test_the_application_returns_a_successful_response",
+      "tests_feature_feedbackworkflowtest",
+      "tests_feature_feedbackworkflowtest_feedbackworkflowtest",
+      "tests_feature_feedbackworkflowtest_feedbackworkflowtest_test_founder_can_update_feedback_workflow_and_export_csv",
+      "tests_feature_productdiscoverytest",
+      "tests_feature_productdiscoverytest_productdiscoverytest",
+      "tests_feature_productdiscoverytest_productdiscoverytest_test_home_can_filter_products_by_stage_and_goal",
+      "tests_testcase",
+      "tests_testcase_testcase"
+    ],
+    "3": [
+      "database_migrations_0001_01_01_000000_create_users_table",
+      "database_migrations_0001_01_01_000000_create_users_table_down",
+      "database_migrations_0001_01_01_000000_create_users_table_up",
+      "database_migrations_0001_01_01_000001_create_cache_table",
+      "database_migrations_0001_01_01_000001_create_cache_table_down",
+      "database_migrations_0001_01_01_000001_create_cache_table_up",
+      "database_migrations_0001_01_01_000002_create_jobs_table",
+      "database_migrations_0001_01_01_000002_create_jobs_table_down",
+      "database_migrations_0001_01_01_000002_create_jobs_table_up",
+      "database_migrations_2026_09_22_000001_create_products_table",
+      "database_migrations_2026_09_22_000001_create_products_table_down",
+      "database_migrations_2026_09_22_000001_create_products_table_up",
+      "database_migrations_2026_09_22_000002_create_feedback_table",
+      "database_migrations_2026_09_22_000002_create_feedback_table_down",
+      "database_migrations_2026_09_22_000002_create_feedback_table_up",
+      "database_migrations_2026_09_22_000003_add_user_id_to_products_table",
+      "database_migrations_2026_09_22_000003_add_user_id_to_products_table_down",
+      "database_migrations_2026_09_22_000003_add_user_id_to_products_table_up",
+      "database_migrations_2026_09_22_000004_add_media_to_products_table",
+      "database_migrations_2026_09_22_000004_add_media_to_products_table_down",
+      "database_migrations_2026_09_22_000004_add_media_to_products_table_up",
+      "database_migrations_2026_09_22_000005_add_publication_status_to_products_table",
+      "database_migrations_2026_09_22_000005_add_publication_status_to_products_table_down",
+      "database_migrations_2026_09_22_000005_add_publication_status_to_products_table_up",
+      "database_migrations_2026_09_22_000006_add_admin_flag_to_users_table",
+      "database_migrations_2026_09_22_000006_add_admin_flag_to_users_table_down",
+      "database_migrations_2026_09_22_000006_add_admin_flag_to_users_table_up",
+      "database_migrations_2026_09_22_000007_add_workflow_to_feedback_table",
+      "database_migrations_2026_09_22_000007_add_workflow_to_feedback_table_down",
+      "database_migrations_2026_09_22_000007_add_workflow_to_feedback_table_up",
+      "illuminate_database_migrations_migration",
+      "illuminate_database_schema_blueprint",
+      "illuminate_support_facades_schema"
+    ],
+    "4": [
+      "composer_scripts",
+      "composer_scripts_dev",
+      "composer_scripts_post_autoload_dump",
+      "composer_scripts_post_create_project_cmd",
+      "composer_scripts_post_root_package_install",
+      "composer_scripts_post_update_cmd",
+      "composer_scripts_pre_package_uninstall",
+      "composer_scripts_setup",
+      "composer_scripts_test",
+      "ref_composer_config_disableprocesstimeout",
+      "ref_composer_install",
+      "ref_illuminate_foundation_composerscripts_postautoloaddump",
+      "ref_illuminate_foundation_composerscripts_prepackageuninstall",
+      "ref_npm_install_ignore_scripts",
+      "ref_npm_run_build",
+      "ref_php_artisan_config_clear_ansi_no_additional_args",
+      "ref_php_artisan_dev",
+      "ref_php_artisan_key_generate",
+      "ref_php_artisan_key_generate_ansi",
+      "ref_php_artisan_migrate_force",
+      "ref_php_artisan_migrate_graceful_ansi",
+      "ref_php_artisan_package_discover_ansi",
+      "ref_php_artisan_test",
+      "ref_php_artisan_vendor_publish_tag_laravel_assets_ansi_force",
+      "ref_php_r_file_exists_database_database_sqlite_touch_database_database_sqlite",
+      "ref_php_r_file_exists_env_copy_env_example_env"
+    ],
+    "5": [
+      "app_http_controllers_feedbackcontroller_feedbackcontroller",
+      "app_http_controllers_feedbackcontroller_feedbackcontroller_authorizeownerfeedback",
+      "app_http_controllers_feedbackcontroller_feedbackcontroller_export",
+      "app_http_controllers_feedbackcontroller_feedbackcontroller_show",
+      "app_http_controllers_feedbackcontroller_feedbackcontroller_update",
+      "app_mail_feedbackreceived",
+      "app_mail_feedbackreceived_feedbackreceived",
+      "app_mail_feedbackreceived_feedbackreceived_build",
+      "app_mail_feedbackreceived_feedbackreceived_construct",
+      "app_models_feedback",
+      "app_models_feedback_feedback",
+      "app_models_feedback_feedback_product",
+      "app_models_product",
+      "app_models_product_product_user",
+      "illuminate_bus_queueable",
+      "illuminate_database_eloquent_factories_hasfactory",
+      "illuminate_database_eloquent_model",
+      "illuminate_database_eloquent_relations_belongsto",
+      "illuminate_mail_mailable",
+      "illuminate_queue_serializesmodels",
+      "self",
+      "symfony_component_httpfoundation_streamedresponse"
+    ],
+    "6": [
+      "concurrently",
+      "laravel_multiplex",
+      "laravel_vite_plugin",
+      "package",
+      "package_devdependencies",
+      "package_devdependencies_concurrently",
+      "package_devdependencies_laravel_vite_plugin",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_vite",
+      "package_devdependencies_vite",
+      "package_optionaldependencies",
+      "package_optionaldependencies_laravel_multiplex",
+      "package_private",
+      "package_schema",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_type",
+      "tailwindcss",
+      "tailwindcss_vite",
+      "vite"
+    ],
+    "7": [
+      "config_cache",
+      "config_database",
+      "config_session",
+      "database_factories_userfactory",
+      "database_factories_userfactory_userfactory",
+      "database_factories_userfactory_userfactory_definition",
+      "database_factories_userfactory_userfactory_unverified",
+      "illuminate_database_eloquent_factories_factory",
+      "illuminate_support_facades_hash",
+      "illuminate_support_str",
+      "pdo_mysql",
+      "static"
+    ],
+    "8": [
+      "readme",
+      "readme_cloudtroops",
+      "readme_current_phase_notes",
+      "readme_local_setup",
+      "readme_mvp_loop",
+      "readme_phase_1_features",
+      "readme_stack",
+      "readme_verification"
+    ],
+    "9": [
+      "app_providers_appserviceprovider",
+      "app_providers_appserviceprovider_appserviceprovider",
+      "app_providers_appserviceprovider_appserviceprovider_boot",
+      "app_providers_appserviceprovider_appserviceprovider_register",
+      "bootstrap_providers",
+      "illuminate_support_serviceprovider"
+    ],
+    "10": [
+      "bootstrap_app",
+      "illuminate_foundation_application",
+      "illuminate_foundation_configuration_exceptions",
+      "illuminate_foundation_configuration_middleware",
+      "public_index"
+    ],
+    "11": [
+      "config_logging",
+      "monolog_handler_nullhandler",
+      "monolog_handler_streamhandler",
+      "monolog_handler_syslogudphandler",
+      "monolog_processor_psrlogmessageprocessor"
+    ],
+    "12": [
+      "agents",
+      "agents_agent_setup",
+      "agents_laravel_application",
+      "agents_prerequisites"
+    ],
+    "13": [
+      "claude",
+      "claude_agent_setup",
+      "claude_laravel_application",
+      "claude_prerequisites"
+    ],
+    "14": [
+      "phpunit_framework_testcase",
+      "tests_unit_exampletest",
+      "tests_unit_exampletest_exampletest",
+      "tests_unit_exampletest_exampletest_test_that_true_is_true"
+    ],
+    "15": [
+      "illuminate_foundation_inspiring",
+      "illuminate_support_facades_artisan",
+      "routes_console"
+    ],
+    "16": [
+      "resources_views_products_create_blade",
+      "resources_views_products_create_blade_php_products_form",
+      "resources_views_products_create_blade_php_products_partials_errors"
+    ],
+    "17": [
+      "resources_views_products_edit_blade",
+      "resources_views_products_edit_blade_php_products_form",
+      "resources_views_products_edit_blade_php_products_partials_errors"
+    ],
+    "18": [
+      "resources_js_app",
+      "resources_js_bootstrap"
+    ],
+    "19": [
+      "resources_views_auth_login_blade",
+      "resources_views_auth_login_blade_php_products_partials_errors"
+    ],
+    "20": [
+      "resources_views_auth_register_blade",
+      "resources_views_auth_register_blade_php_products_partials_errors"
+    ],
+    "21": [
+      "resources_views_products_show_blade",
+      "resources_views_products_show_blade_php_products_partials_errors"
+    ],
+    "22": [
+      "artisan"
+    ],
+    "23": [
+      "config_app"
+    ],
+    "24": [
+      "config_filesystems"
+    ],
+    "25": [
+      "config_mail"
+    ],
+    "26": [
+      "config_queue"
+    ],
+    "27": [
+      "config_services"
+    ],
+    "28": [
+      "resources_views_admin_index_blade"
+    ],
+    "29": [
+      "resources_views_components_layouts_app_blade"
+    ],
+    "30": [
+      "resources_views_dashboard_blade"
+    ],
+    "31": [
+      "resources_views_emails_feedback_received_blade"
+    ],
+    "32": [
+      "resources_views_feedback_show_blade"
+    ],
+    "33": [
+      "resources_views_products_form_blade"
+    ],
+    "34": [
+      "resources_views_products_index_blade"
+    ],
+    "35": [
+      "resources_views_products_partials_errors_blade"
+    ],
+    "36": [
+      "resources_views_welcome_blade"
+    ],
+    "37": [
+      "vite_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.13124274099883856,
+    "1": 0.04878048780487805,
+    "2": 0.09982174688057041,
+    "3": 0.0946969696969697,
+    "4": 0.08,
+    "5": 0.15584415584415584,
+    "6": 0.09523809523809523,
+    "7": 0.19696969696969696,
+    "8": 0.25,
+    "9": 0.4,
+    "10": 0.4,
+    "11": 0.4,
+    "12": 0.5,
+    "13": 0.5,
+    "14": 0.6666666666666666,
+    "15": 0.6666666666666666,
+    "16": 0.6666666666666666,
+    "17": 0.6666666666666666,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0
+  },
+  "gods": [
+    {
+      "id": "app_models_product_product",
+      "label": "Product",
+      "degree": 35
+    },
+    {
+      "id": "app_models_user_user",
+      "label": "User",
+      "degree": 22
+    },
+    {
+      "id": "app_models_feedback_feedback",
+      "label": "Feedback",
+      "degree": 16
+    },
+    {
+      "id": "app_http_controllers_productcontroller_productcontroller",
+      "label": "ProductController",
+      "degree": 15
+    },
+    {
+      "id": "tests_testcase_testcase",
+      "label": "TestCase",
+      "degree": 12
+    },
+    {
+      "id": "app_mail_feedbackreceived_feedbackreceived",
+      "label": "FeedbackReceived",
+      "degree": 9
+    },
+    {
+      "id": "composer_scripts",
+      "label": "scripts",
+      "degree": 9
+    },
+    {
+      "id": "app_http_controllers_authcontroller_authcontroller",
+      "label": "AuthController",
+      "degree": 8
+    },
+    {
+      "id": "app_http_controllers_feedbackcontroller_feedbackcontroller",
+      "label": "FeedbackController",
+      "degree": 8
+    },
+    {
+      "id": "composer_require_dev",
+      "label": "require-dev",
+      "degree": 8
+    }
+  ],
+  "surprises": [
+    {
+      "source": "FeedbackController",
+      "target": "Controller",
+      "source_files": [
+        "app/Http/Controllers/FeedbackController.php",
+        "app/Http/Controllers/Controller.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "inherits",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "AdminController",
+      "target": "Controller",
+      "source_files": [
+        "app/Http/Controllers/AdminController.php",
+        "app/Http/Controllers/Controller.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "inherits",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "AuthController",
+      "target": "Controller",
+      "source_files": [
+        "app/Http/Controllers/AuthController.php",
+        "app/Http/Controllers/Controller.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "inherits",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "DashboardController",
+      "target": "Controller",
+      "source_files": [
+        "app/Http/Controllers/DashboardController.php",
+        "app/Http/Controllers/Controller.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "inherits",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "ProductController",
+      "target": "Controller",
+      "source_files": [
+        "app/Http/Controllers/ProductController.php",
+        "app/Http/Controllers/Controller.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "inherits",
+      "why": "cross-file semantic connection"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Product` connect `Product` to `User`, `Feedback`?",
+      "why": "High betweenness centrality (0.050) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `User` connect `User` to `Product`, `Feedback`, `Illuminate\\Support\\Str`?",
+      "why": "High betweenness centrality (0.032) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `scripts` connect `scripts` to `composer.json`?",
+      "why": "High betweenness centrality (0.029) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `$schema`, `name`, `type` to the rest of the system?",
+      "why": "73 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Product` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13124274099883856 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `composer.json` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.04878048780487805 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `User` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09982174688057041 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

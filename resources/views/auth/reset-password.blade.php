@@ -1,0 +1,3 @@
+<x-layouts.app title="Reset Password - CloudTroops">
+<section class="section narrow"><p class="eyebrow">Account recovery</p><h1>Reset password</h1>@include('products.partials-errors')<form class="form" method="post" action="{{ route('password.update') }}">@csrf<input type="hidden" name="token" value="{{ $token }}"><label>Email<input type="email" name="email" value="{{ old('email', $email) }}" required autofocus></label><label>Password baru<input type="password" name="password" required></label><label>Konfirmasi password baru<input type="password" name="password_confirmation" required></label><button class="btn primary">Simpan Password Baru</button></form></section>
+</x-layouts.app>
