@@ -33,4 +33,9 @@ class Product extends Model
     {
         return $this->hasMany(Feedback::class);
     }
+
+    public function articles(): HasMany
+    {
+        return $this->hasMany(Article::class);
+    }
 }

@@ -16,6 +16,8 @@ class DashboardController extends Controller
             ->latest()
             ->get();
 
+        $articles = Auth::user()->articles()->latest()->get();
+
         $ownedProductIds = $products->pluck('id');
         $feedbackQuery = \App\Models\Feedback::query()
             ->whereIn('product_id', $ownedProductIds)
@@ -36,6 +38,7 @@ class DashboardController extends Controller
 
         return view('dashboard', [
             'products' => $products,
+            'articles' => $articles,
             'feedbackItems' => $feedbackQuery->paginate(8)->withQueryString(),
             'filters' => $request->only(['product_id', 'willingness', 'rating']),
         ]);

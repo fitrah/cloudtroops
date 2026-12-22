@@ -1,4 +1,4 @@
-<x-layouts.app title="Onboarding Founder - CloudTroops">
+<x-layouts.app title="Onboarding Founder - CloudTroops" :noindex="true">
 <section class="section narrow"><p class="eyebrow">Founder onboarding</p><h1>Lengkapi produk pertama</h1><p class="lead">CloudTroops bekerja paling baik kalau founder langsung punya profil produk lengkap: problem, demo, logo/screenshot, dan link support bila ada.</p>
 <div class="grid">
   <article class="card"><div class="meta"><span>{{ $hasCompletedProfile ? 'Selesai' : 'Perlu dilengkapi' }}</span></div><h3>1. Akun founder</h3><p>Pastikan nama dan email founder benar agar feedback dan reset password terkirim.</p><a class="btn" href="{{ route('profile.edit') }}">Cek profil</a></article>
