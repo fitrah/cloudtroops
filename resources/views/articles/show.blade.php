@@ -216,4 +216,6 @@
     </div>
   </div>
 </section>
+
+<x-join-community />
 </x-layouts.app>

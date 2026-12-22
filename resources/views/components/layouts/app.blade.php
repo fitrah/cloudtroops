@@ -81,6 +81,6 @@
   </nav>
   @if(session('status'))<div class="flash">{{ session('status') }}</div>@endif
   <main>{{ $slot }}</main>
-  <footer class="footer">CloudTroops — komunitas belajar bareng, berbagi catatan, dan tumbuh bareng.<br><a href="{{ route('pages.terms') }}">Terms</a> · <a href="{{ route('pages.privacy') }}">Privacy</a> · <a href="{{ route('pages.disclaimer') }}">Disclaimer</a> · <a href="{{ route('pages.contact') }}">Contact</a></footer>
+  <footer class="footer">CloudTroops — komunitas belajar bareng, berbagi catatan, dan tumbuh bareng.<br><a href="{{ route('pages.terms') }}">Terms</a> · <a href="{{ route('pages.privacy') }}">Privacy</a> · <a href="{{ route('pages.disclaimer') }}">Disclaimer</a> · <a href="{{ route('pages.contact') }}">Contact</a><br><span class="footer-community"><a href="{{ config('community.telegram') }}" target="_blank" rel="noopener noreferrer">Gabung Telegram</a> · <a href="{{ config('community.whatsapp') }}" target="_blank" rel="noopener noreferrer">Gabung Grup WhatsApp</a></span></footer>
 </body>
 </html>

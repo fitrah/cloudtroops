@@ -53,4 +53,6 @@
   </div>
   {{ $articles->links() }}
 </section>
+
+<x-join-community />
 </x-layouts.app>

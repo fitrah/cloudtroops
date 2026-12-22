@@ -116,4 +116,6 @@
     {{ $products->links() }}
   @endif
 </section>
+
+<x-join-community />
 </x-layouts.app>
